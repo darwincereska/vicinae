@@ -1,0 +1,185 @@
+// This configuration is merged with the default vicinae configuration file, which you can obtain by running the `vicinae config default` command.
+// Every item defined in this file takes precedence over the values defined in the default config or any other imported file.
+//
+// You can make manual edits to this file, however you should keep in mind that this file may be written to by vicinae when a configuration change is made through the GUI.
+// When that happens, any custom comments or formatting will be lost.
+//
+// If you want to maintain a configuration file with your own comments and formatting, you should create a separate file and add it to the 'imports' array.
+//
+// Learn more about configuration at https://docs.vicinae.com/config
+
+{
+   "$schema": "https://vicinae.com/schemas/config.json",
+   "font": {
+      "rendering": "native",
+      "normal": {}
+   },
+   "theme": {
+      "dark": {
+         "name": "noctalia"
+      }
+   },
+   "launcher_window": {
+      "opacity": 0.9,
+      "client_side_decorations": {
+         "enabled": true
+      },
+      "layer_shell": {
+         "enabled": true
+      },
+      "material": "blur"
+   },
+   "providers": {
+      "@jomifepe/store.raycast.bitwarden": {
+         "preferences": {
+            "cliPath": "/usr/bin/bw",
+            "fetchFavicons": true,
+            "repromptIgnoreDuration": "-1",
+            "serverUrl": "https://passwords.darwincereska.dev",
+            "shouldCacheVaultItems": true,
+            "syncOnLaunch": true,
+            "windowActionOnCopy": "close"
+         },
+         "entrypoints": {
+            "authenticator": {
+               "alias": "auth"
+            },
+            "create-folder": {
+               "enabled": false
+            },
+            "create-login": {
+               "enabled": false
+            },
+            "create-send": {
+               "enabled": false
+            },
+            "generate-password": {
+               "enabled": false
+            },
+            "generate-password-quick": {
+               "enabled": false
+            },
+            "lock-vault": {
+               "enabled": false
+            },
+            "logout-vault": {
+               "enabled": false
+            },
+            "receive-send": {
+               "enabled": false
+            },
+            "search": {
+               "alias": "pass"
+            },
+            "search-sends": {
+               "enabled": false
+            }
+         }
+      },
+      "@sovereign/store.vicinae.hypr-keybinds": {
+         "enabled": false
+      },
+      "@tonka3000/store.raycast.speedtest": {
+         "enabled": false
+      },
+      "applications": {
+         "preferences": {
+            "defaultAction": "launch",
+            "paths": [
+               "/home/darwin/.local/share/applications",
+               "/home/darwin/.local/share/flatpak/exports/share/applications",
+               "/var/lib/flatpak/exports/share/applications",
+               "/usr/local/share/applications",
+               "/usr/share/applications"
+            ]
+         },
+         "entrypoints": {
+            "Alacritty": {
+               "enabled": true
+            },
+            "Helix": {
+               "enabled": false
+            },
+            "com.mitchellh.ghostty": {
+               "alias": "term"
+            },
+            "dev.noctalia.Noctalia": {
+               "enabled": false
+            },
+            "kitty": {
+               "enabled": false
+            },
+            "md.obsidian.Obsidian": {
+               "alias": "notes"
+            },
+            "nwg-panel-config": {
+               "enabled": false
+            },
+            "org.freedesktop.GnomeAbrt": {
+               "enabled": false
+            },
+            "org.gnome.DiskUtility": {
+               "enabled": true
+            },
+            "setroubleshoot": {
+               "enabled": false
+            },
+            "system-config-language": {
+               "enabled": false
+            },
+            "uuctl": {
+               "enabled": false
+            },
+            "vncviewer": {
+               "enabled": false
+            }
+         }
+      },
+      "browser-extension": {
+         "enabled": false
+      },
+      "clipboard": {
+         "entrypoints": {
+            "history": {
+               "alias": "clip"
+            }
+         }
+      },
+      "developer": {
+         "enabled": false
+      },
+      "manage-shortcuts": {
+         "enabled": true
+      },
+      "power": {
+         "entrypoints": {
+            "lock": {
+               "preferences": {
+                  "confirm": false,
+                  "customProgram": "noctalia msg session lock"
+               }
+            }
+         }
+      },
+      "scripts": {
+         "preferences": {
+            "customDirs": [
+               "/home/darwin/.config/vicinae/scripts"
+            ]
+         }
+      },
+      "snippets": {
+         "enabled": false
+      },
+      "system": {
+         "entrypoints": {
+            "run": {
+               "enabled": false
+            }
+         }
+      },
+      "wm": {
+         "enabled": false
+      }
+   }
+}

@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# @vicinae.schemaVersion 1
+# @vicinae.title Noctalia Wallhaven Picker
+# @vicinae.mode silent
+# @vicinae.description Opens Noctalia's Wallhaven selector
+# @vicinae.keywords ["wallpaper"]
+# @vicinae.icon https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wallhaven.png
+
+noctalia msg panel-toggle noctalia/wallhaven:browser
